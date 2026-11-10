@@ -1,6 +1,6 @@
 # Grade Report: Data Mining and Analytics 
 
-**Student:** 220647454627  
+**Student:**  230242491975   
 **Semester:** _ONE_                               
 **Academic Year:** _2026/2027_
 
@@ -21,4 +21,4 @@
 | Assignment 6       |  13%    |           |                |                                              |
 | Test II            |  15%    |           |                |                                              |
 | Assignment 7       |   6%    |           |                |                                              |
-| **Total**          | **100%**|  **00**   |   **46.73/60** |                                              |
+| **Total**          | **100%**|           |   **/60**      |                                              |
